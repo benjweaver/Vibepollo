@@ -1,20 +1,22 @@
-# Vibepollo
+# Vibepollo for macOS
 
 > [!NOTE]
 > **This is a contributor's fork, not the official Vibepollo.** Official releases come from
 > [Nonary/Vibepollo](https://github.com/Nonary/Vibepollo). I contribute to Vibepollo, mainly the
 > macOS port, and this fork is where I do most of that work before it goes upstream.
 >
-> **Vibepollo for macOS:** until upstream publishes macOS builds, unofficial ones, signed and
-> notarized, are on this fork's [Releases](https://github.com/benjweaver/Vibepollo/releases)
-> page. They're built from the [`macos`](https://github.com/benjweaver/Vibepollo/tree/macos)
-> branch, which follows upstream `canary`.
+> **Download Vibepollo for Mac:** until upstream publishes macOS builds, unofficial ones for
+> Apple Silicon and Intel Macs (macOS 15 or later), signed with a Developer ID and notarized by
+> Apple, are on this fork's [Releases](https://github.com/benjweaver/Vibepollo/releases) page.
+> They're built from the [`macos`](https://github.com/benjweaver/Vibepollo/tree/macos) branch,
+> which follows upstream `canary`. Stream your Mac to Moonlight with a per-client virtual
+> display, HDR, Remote Monitor, and Remote Input.
 >
 > **Direct touch (macOS 27):** the released builds emulate touch with the mouse. For a real
 > touchscreen, build Vibepollo yourself and sign its touch helper with Apple's HID Virtual
 > Device (development) capability, as [docs/macos_touch.md](docs/macos_touch.md) describes,
-> then connect with a client that sends native touch, such as
-> [this Moonlight for iOS and iPadOS fork](https://github.com/benjweaver/moonlight-ios).
+> then connect with a client that sends native touch, such as my
+> [Moonlight for iOS and iPadOS fork](https://github.com/benjweaver/moonlight-ios).
 
 ## What is Vibepollo?
 
